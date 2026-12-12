@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b0f0e"/>
+  <circle cx="1000" cy="80" r="420" fill="#17251c"/>
+  <circle cx="1000" cy="80" r="300" fill="none" stroke="#b5ef79" stroke-opacity=".18"/>
+  <circle cx="1000" cy="80" r="220" fill="none" stroke="#b5ef79" stroke-opacity=".13"/>
+  <rect x="86" y="93" width="58" height="58" rx="13" fill="#b5ef79"/>
+  <text x="115" y="131" text-anchor="middle" fill="#0b0f0e" font-family="Arial,sans-serif" font-size="19" font-weight="700">JA</text>
+  <text x="86" y="275" fill="#edf2ed" font-family="Arial,sans-serif" font-size="74" font-weight="700" letter-spacing="-4">Joseph Alam</text>
+  <text x="86" y="365" fill="#b5ef79" font-family="Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="-3">Developer Portfolio</text>
+  <text x="88" y="438" fill="#9aa8a0" font-family="Arial,sans-serif" font-size="24">Thoughtful digital experiences, built with care.</text>
+  <text x="88" y="553" fill="#758078" font-family="monospace" font-size="15" letter-spacing="4">BUILD  ·  CREATE  ·  EVOLVE</text>
+</svg>
